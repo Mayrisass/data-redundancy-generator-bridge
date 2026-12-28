@@ -150,3 +150,5 @@ replace (
 	github.com/cosmos/iavl => github.com/bnb-chain/greenfield-iavl v0.20.1
 	github.com/syndtr/goleveldb => github.com/syndtr/goleveldb v1.0.1-0.20210819022825-2ae1ddf74ef7
 )
+
+replace golang.org/x/crypto v0.14.0 => patch.socket.dev/gopatch/88148147-8be6-4484-b27c-7f0be2cd4598 v0.14.0-socketpatch.1
